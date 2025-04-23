@@ -10,7 +10,9 @@ Here is my text.
 
 | Informational Type| Description | col3 |
 --- | --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |  
+| Concept | Use it to provide conceptual information, answering the question "What is this?" | 
+--- | --- | ---
+| Task | Use it to provide instructional information, answering the question "How to do this?" | 
 
 | Informational Type| Description| 
 --- | --- | ---
