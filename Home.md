@@ -15,10 +15,6 @@ Here is my text.
 | Reference| Use it to provide additional information, such as a table with reference values, or additonal information |
 
 
-
-
-
-
 ## Heading 2
 
 ### Heading 3
