@@ -14,12 +14,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" | 
 | Reference| Use it to provide additional information, such as a table with reference values, or additonal information |
 
-| Informational Type| Description| 
---- | --- | ---
-| Concept| Use it to provide conceptual information, answering the question "What is this?" 
---- | --- | ---
-| Task | Use it to provide instructional information, answering the question "How to do this?" | 
-| Reference| Use it to provide additional information, such as a table with reference values, or additonal information | 
+
 
 
 
