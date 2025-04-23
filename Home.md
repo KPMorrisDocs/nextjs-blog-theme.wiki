@@ -3,7 +3,7 @@
 Here is my text.
 
 
-| col1 | col2 | col3 |
+| This is| How We| Do It|
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 |
