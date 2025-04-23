@@ -14,7 +14,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" | 
 | Reference| Use it to provide additional information, such as a table with reference values, or additonal information |
 
-https://github.com/KPMorrisDocs/nextjs-blog-theme/blob/e0a1238a90535db08e8c258891e5696fce9d3de4/12.png
+![image]https://github.com/KPMorrisDocs/nextjs-blog-theme/blob/e0a1238a90535db08e8c258891e5696fce9d3de4/12.png
 
 
 ## Heading 2
