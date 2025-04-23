@@ -8,6 +8,15 @@ Here is my text.
 | col1 text | col2 text | col3 text |
 
 
+
+| Informational Type| Description| Concept|
+--- | --- | ---
+| Concept | col2 text | col3 text |
+| col1 text | col2 text | col3 text |
+
+
+
+
 ## Heading 2
 
 ### Heading 3
