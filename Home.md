@@ -8,7 +8,7 @@ Here is my text.
 | col1 text | col2 text | col3 text |
 
 
-| Informational Type| Description| col3 |
+| Informational Type| Description| 
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
