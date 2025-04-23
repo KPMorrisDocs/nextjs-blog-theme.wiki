@@ -8,7 +8,7 @@ Here is my text.
 | col1 text | col2 text | col3 text |
 
 
-| Informational Type| Description ||
+| Informational Type| Description |
 --- | --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" | 
 | Task | Use it to provide instructional information, answering the question "How to do this?" | 
